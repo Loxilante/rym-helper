@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "rym-helper",
+  "version": "0.3.0",
+  "description": "Show track ratings on RYM release pages and add songs to lists by clicking track numbers.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://rateyourmusic.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://rateyourmusic.com/release/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
