@@ -12,5 +12,3 @@ Install `rym_helper.js` with Tampermonkey.
 2. Enable Developer mode
 3. Click **Load unpacked**
 4. Select the `chrome-extension` folder
-
-Local installation is free. Publishing to the Chrome Web Store requires a one-time registration fee.
